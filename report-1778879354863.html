@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BT Monitor Report — 2026-05-15 21:09:14</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; margin: 0; background: #f3f4f6; color: #111; }
+    .header { background: #003d7a; color: white; padding: 32px 40px; }
+    .header h1 { margin: 0; font-size: 24px; }
+    .header p { margin: 8px 0 0; color: #93c5fd; font-size: 14px; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 32px 40px; }
+    table { width: 100%; border-collapse: collapse; background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+    th { background: #003d7a; color: white; padding: 10px 12px; text-align: left; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
+    .score { font-size: 48px; font-weight: bold; }
+    .score.good { color: #16a34a; }
+    .score.warn { color: #d97706; }
+    .score.bad { color: #dc2626; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>🏦 BT Monitor — Site Health Report</h1>
+    <p>Target: <strong>http://localhost:3000</strong> &nbsp;·&nbsp; Scanned: 2026-05-15 21:09:14 &nbsp;·&nbsp; Pages: 15</p>
+  </div>
+  <div class="container">
+    <!-- Health Score -->
+    <div style="background:white;border-radius:12px;padding:32px;box-shadow:0 1px 3px rgba(0,0,0,0.1);margin-bottom:24px;display:flex;align-items:center;gap:32px">
+      <div>
+        <div class="score bad">0</div>
+        <div style="color:#6b7280;font-size:14px">Health Score / 100</div>
+      </div>
+      <div style="display:flex;gap:24px">
+        <div><span style="font-size:28px;font-weight:bold;color:#dc2626">44</span><br><span style="font-size:12px;color:#6b7280">Critical</span></div>
+        <div><span style="font-size:28px;font-weight:bold;color:#d97706">10</span><br><span style="font-size:12px;color:#6b7280">Warnings</span></div>
+        <div><span style="font-size:28px;font-weight:bold;color:#111">56</span><br><span style="font-size:12px;color:#6b7280">Total Issues</span></div>
+        <div><span style="font-size:28px;font-weight:bold;color:#111">15</span><br><span style="font-size:12px;color:#6b7280">Pages Scanned</span></div>
+      </div>
+    </div>
+
+    <!-- Summary cards -->
+    <div style="display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px">
+      
+    <div style="background:white;border-radius:8px;padding:16px;box-shadow:0 1px 3px rgba(0,0,0,0.1);min-width:160px">
+      <div style="font-size:24px;font-weight:bold;color:#111">44</div>
+      <div style="font-size:13px;color:#6b7280;margin-top:4px">🔗 Broken Links</div>
+    </div>
+    <div style="background:white;border-radius:8px;padding:16px;box-shadow:0 1px 3px rgba(0,0,0,0.1);min-width:160px">
+      <div style="font-size:24px;font-weight:bold;color:#111">2</div>
+      <div style="font-size:13px;color:#6b7280;margin-top:4px">↪️ Redirect Chains</div>
+    </div>
+    <div style="background:white;border-radius:8px;padding:16px;box-shadow:0 1px 3px rgba(0,0,0,0.1);min-width:160px">
+      <div style="font-size:24px;font-weight:bold;color:#111">5</div>
+      <div style="font-size:13px;color:#6b7280;margin-top:4px">🖼️ Broken Images</div>
+    </div>
+    <div style="background:white;border-radius:8px;padding:16px;box-shadow:0 1px 3px rgba(0,0,0,0.1);min-width:160px">
+      <div style="font-size:24px;font-weight:bold;color:#111">1</div>
+      <div style="font-size:13px;color:#6b7280;margin-top:4px">📝 Placeholder Content</div>
+    </div>
+    <div style="background:white;border-radius:8px;padding:16px;box-shadow:0 1px 3px rgba(0,0,0,0.1);min-width:160px">
+      <div style="font-size:24px;font-weight:bold;color:#111">1</div>
+      <div style="font-size:13px;color:#6b7280;margin-top:4px">⏱️ Slow Pages</div>
+    </div>
+    <div style="background:white;border-radius:8px;padding:16px;box-shadow:0 1px 3px rgba(0,0,0,0.1);min-width:160px">
+      <div style="font-size:24px;font-weight:bold;color:#111">1</div>
+      <div style="font-size:13px;color:#6b7280;margin-top:4px">👁️ Hidden Images</div>
+    </div>
+    <div style="background:white;border-radius:8px;padding:16px;box-shadow:0 1px 3px rgba(0,0,0,0.1);min-width:160px">
+      <div style="font-size:24px;font-weight:bold;color:#111">1</div>
+      <div style="font-size:13px;color:#6b7280;margin-top:4px">📋 Form Issues</div>
+    </div>
+    <div style="background:white;border-radius:8px;padding:16px;box-shadow:0 1px 3px rgba(0,0,0,0.1);min-width:160px">
+      <div style="font-size:24px;font-weight:bold;color:#111">1</div>
+      <div style="font-size:13px;color:#6b7280;margin-top:4px">⚠️ JavaScript Errors</div>
+    </div>
+    </div>
+
+    <!-- Issues table -->
+    <h2 style="font-size:18px;font-weight:600;margin:0 0 12px">All Issues</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Severity</th>
+          <th>Category</th>
+          <th>Page</th>
+          <th>Issue</th>
+          <th>Detail</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000" style="color:#2563eb">/</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Credit Personal (link rapid)" → http://localhost:3000/crdite/personal</td>
+    </tr>
+    <tr style="background:#fffbeb">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#d97706;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          WARNING
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">↪️ Redirect Chains</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000" style="color:#2563eb">/</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Redirect chain (4 hops)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">http://localhost:3000/r1 → ... → http://localhost:3000/economii/depozite</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000" style="color:#2563eb">/</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Produse Premium" → http://localhost:3000/produse/premium</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000" style="color:#2563eb">/</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Relații Investitori" → http://localhost:3000/investitori/rapoarte</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000" style="color:#2563eb">/</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"GDPR & Privacy" → http://localhost:3000/legal/gdpr-policy</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/" style="color:#2563eb">/</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Credit Personal (link rapid)" → http://localhost:3000/crdite/personal</td>
+    </tr>
+    <tr style="background:#fffbeb">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#d97706;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          WARNING
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">↪️ Redirect Chains</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/" style="color:#2563eb">/</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Redirect chain (4 hops)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">http://localhost:3000/r1 → ... → http://localhost:3000/economii/depozite</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/" style="color:#2563eb">/</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Produse Premium" → http://localhost:3000/produse/premium</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/" style="color:#2563eb">/</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Relații Investitori" → http://localhost:3000/investitori/rapoarte</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/" style="color:#2563eb">/</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"GDPR & Privacy" → http://localhost:3000/legal/gdpr-policy</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/credite/personal" style="color:#2563eb">/credite/personal</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Produse Premium" → http://localhost:3000/produse/premium</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/credite/personal" style="color:#2563eb">/credite/personal</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Relații Investitori" → http://localhost:3000/investitori/rapoarte</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/credite/personal" style="color:#2563eb">/credite/personal</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"GDPR & Privacy" → http://localhost:3000/legal/gdpr-policy</td>
+    </tr>
+    <tr style="background:#fffbeb">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#d97706;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          WARNING
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🖼️ Broken Images</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/credite/personal" style="color:#2563eb">/credite/personal</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Broken image (failed to load)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">http://localhost:3000/images/credit-personal.jpg</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/carduri/debit" style="color:#2563eb">/carduri/debit</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Produse Premium" → http://localhost:3000/produse/premium</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/carduri/debit" style="color:#2563eb">/carduri/debit</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Relații Investitori" → http://localhost:3000/investitori/rapoarte</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/carduri/debit" style="color:#2563eb">/carduri/debit</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"GDPR & Privacy" → http://localhost:3000/legal/gdpr-policy</td>
+    </tr>
+    <tr style="background:#fffbeb">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#d97706;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          WARNING
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🖼️ Broken Images</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/carduri/debit" style="color:#2563eb">/carduri/debit</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Broken image (failed to load)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">http://localhost:3000/images/card-debit.png</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/economii/depozite" style="color:#2563eb">/economii/depozite</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Produse Premium" → http://localhost:3000/produse/premium</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/economii/depozite" style="color:#2563eb">/economii/depozite</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Relații Investitori" → http://localhost:3000/investitori/rapoarte</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/economii/depozite" style="color:#2563eb">/economii/depozite</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"GDPR & Privacy" → http://localhost:3000/legal/gdpr-policy</td>
+    </tr>
+    <tr style="background:#fffbeb">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#d97706;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          WARNING
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🖼️ Broken Images</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/economii/depozite" style="color:#2563eb">/economii/depozite</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Broken image (failed to load)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">http://localhost:3000/images/depozite-hero-large.jpg</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/despre-noi" style="color:#2563eb">/despre-noi</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Produse Premium" → http://localhost:3000/produse/premium</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/despre-noi" style="color:#2563eb">/despre-noi</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Relații Investitori" → http://localhost:3000/investitori/rapoarte</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/despre-noi" style="color:#2563eb">/despre-noi</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"GDPR & Privacy" → http://localhost:3000/legal/gdpr-policy</td>
+    </tr>
+    <tr style="background:#fffbeb">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#d97706;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          WARNING
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">📝 Placeholder Content</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/despre-noi" style="color:#2563eb">/despre-noi</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Placeholder content detected (lorem ipsum)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">Pattern "lorem ipsum" found in page text</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/contact" style="color:#2563eb">/contact</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Produse Premium" → http://localhost:3000/produse/premium</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/contact" style="color:#2563eb">/contact</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Relații Investitori" → http://localhost:3000/investitori/rapoarte</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/contact" style="color:#2563eb">/contact</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"GDPR & Privacy" → http://localhost:3000/legal/gdpr-policy</td>
+    </tr>
+    <tr style="background:#fffbeb">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#d97706;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          WARNING
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">⏱️ Slow Pages</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/credite/ipotecar" style="color:#2563eb">/credite/ipotecar</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Slow page: 7935ms (threshold: 3000ms)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">Load time: 7935ms</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/credite/ipotecar" style="color:#2563eb">/credite/ipotecar</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Produse Premium" → http://localhost:3000/produse/premium</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/credite/ipotecar" style="color:#2563eb">/credite/ipotecar</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Relații Investitori" → http://localhost:3000/investitori/rapoarte</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/credite/ipotecar" style="color:#2563eb">/credite/ipotecar</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"GDPR & Privacy" → http://localhost:3000/legal/gdpr-policy</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/credite/auto" style="color:#2563eb">/credite/auto</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Produse Premium" → http://localhost:3000/produse/premium</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/credite/auto" style="color:#2563eb">/credite/auto</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Relații Investitori" → http://localhost:3000/investitori/rapoarte</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/credite/auto" style="color:#2563eb">/credite/auto</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"GDPR & Privacy" → http://localhost:3000/legal/gdpr-policy</td>
+    </tr>
+    <tr style="background:#fffbeb">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#d97706;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          WARNING
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🖼️ Broken Images</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/credite/auto" style="color:#2563eb">/credite/auto</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Broken image (failed to load)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">http://localhost:3000/images/credit-auto.jpg</td>
+    </tr>
+    <tr style="background:#f9fafb">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#6b7280;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          INFO
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">👁️ Hidden Images</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/credite/auto" style="color:#2563eb">/credite/auto</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Image hidden with display:none</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">http://localhost:3000/images/credit-auto.jpg</td>
+    </tr>
+    <tr style="background:#f9fafb">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#6b7280;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          INFO
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">📋 Form Issues</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/credite/nevoi-personale" style="color:#2563eb">/credite/nevoi-personale</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Form with zero input fields</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">Action: http://localhost:3000/credite/nevoi-personale</td>
+    </tr>
+    <tr style="background:#fffbeb">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#d97706;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          WARNING
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">⚠️ JavaScript Errors</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/credite/nevoi-personale" style="color:#2563eb">/credite/nevoi-personale</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">JavaScript error in console</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">Cannot read properties of undefined (reading 'someMethod')</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/carduri/credit" style="color:#2563eb">/carduri/credit</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Produse Premium" → http://localhost:3000/produse/premium</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/carduri/credit" style="color:#2563eb">/carduri/credit</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Relații Investitori" → http://localhost:3000/investitori/rapoarte</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/carduri/credit" style="color:#2563eb">/carduri/credit</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"GDPR & Privacy" → http://localhost:3000/legal/gdpr-policy</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/carduri/business" style="color:#2563eb">/carduri/business</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Produse Premium" → http://localhost:3000/produse/premium</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/carduri/business" style="color:#2563eb">/carduri/business</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Relații Investitori" → http://localhost:3000/investitori/rapoarte</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/carduri/business" style="color:#2563eb">/carduri/business</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"GDPR & Privacy" → http://localhost:3000/legal/gdpr-policy</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/economii/cont-economii" style="color:#2563eb">/economii/cont-economii</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Produse Premium" → http://localhost:3000/produse/premium</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/economii/cont-economii" style="color:#2563eb">/economii/cont-economii</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Relații Investitori" → http://localhost:3000/investitori/rapoarte</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/economii/cont-economii" style="color:#2563eb">/economii/cont-economii</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"GDPR & Privacy" → http://localhost:3000/legal/gdpr-policy</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/cariere" style="color:#2563eb">/cariere</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Produse Premium" → http://localhost:3000/produse/premium</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/cariere" style="color:#2563eb">/cariere</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Relații Investitori" → http://localhost:3000/investitori/rapoarte</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/cariere" style="color:#2563eb">/cariere</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"GDPR & Privacy" → http://localhost:3000/legal/gdpr-policy</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/r1" style="color:#2563eb">/r1</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Produse Premium" → http://localhost:3000/produse/premium</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/r1" style="color:#2563eb">/r1</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"Relații Investitori" → http://localhost:3000/investitori/rapoarte</td>
+    </tr>
+    <tr style="background:#fef2f2">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#dc2626;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          CRITICAL
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🔗 Broken Links</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/r1" style="color:#2563eb">/r1</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Link broken (404)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">"GDPR & Privacy" → http://localhost:3000/legal/gdpr-policy</td>
+    </tr>
+    <tr style="background:#fffbeb">
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb">
+        <span style="background:#d97706;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">
+          WARNING
+        </span>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">🖼️ Broken Images</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:12px;color:#6b7280">
+        <a href="http://localhost:3000/r1" style="color:#2563eb">/r1</a>
+      </td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:13px">Broken image (failed to load)</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e5e7eb;font-size:11px;color:#6b7280;max-width:300px;word-break:break-all">http://localhost:3000/images/depozite-hero-large.jpg</td>
+    </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
